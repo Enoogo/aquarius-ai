@@ -256,3 +256,11 @@ apksigner verify aligned.apk && zipalign -c -P 16 4 aligned.apk
 改自 [Aries-AI](https://github.com/ZG0704666/Aries-AI) · AGPL-3.0-only
 
 </div>
+
+## ⭐ Star History
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Enoogo/aquarius-ai/reposcope/assets/reposcope/star-history-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Enoogo/aquarius-ai/reposcope/assets/reposcope/star-history.svg" />
+  <img alt="Star History Chart" src="https://raw.githubusercontent.com/Enoogo/aquarius-ai/reposcope/assets/reposcope/star-history.svg" />
+</picture>
