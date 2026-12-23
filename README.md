@@ -260,7 +260,7 @@ apksigner verify aligned.apk && zipalign -c -P 16 4 aligned.apk
 ## ⭐ Star History
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Enoogo/aquarius-ai/reposcope/assets/reposcope/star-history-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Enoogo/aquarius-ai/reposcope/assets/reposcope/star-history.svg" />
-  <img alt="Star History Chart" src="https://raw.githubusercontent.com/Enoogo/aquarius-ai/reposcope/assets/reposcope/star-history.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Enoogo/star-history/data/data/aquarius-ai/star-history-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Enoogo/star-history/data/data/aquarius-ai/star-history.svg" />
+  <img alt="Star History Chart" src="https://raw.githubusercontent.com/Enoogo/star-history/data/data/aquarius-ai/star-history.svg" />
 </picture>
